@@ -1,4 +1,24 @@
+<p align="center">
+  <img src=".github/assets/banner.png" alt="WCAG Fix Library: failing and corrected markup indexed by WCAG 2.2 criterion" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/BuildWithAbdullah/wcag-fix-library/actions/workflows/verify.yml"><img src="https://github.com/BuildWithAbdullah/wcag-fix-library/actions/workflows/verify.yml/badge.svg" alt="CI status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-c6f24e?labelColor=0b0e11" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/node-%3E%3D22.12-c6f24e?labelColor=0b0e11" alt="Node 22.12 or newer">
+  <a href="https://webwrightlabs.com"><img src="https://img.shields.io/badge/by-Webwright%20Labs-c6f24e?labelColor=0b0e11" alt="Built at Webwright Labs"></a>
+</p>
+
 # WCAG Fix Library
+
+**What it is.** Failing markup beside its corrected version for the WCAG 2.2 criteria that matter most, plus a browser driven audit for the criteria no scanner reports.<br>
+**Who it is for.** Developers, QA and accessibility auditors who need to show a client exactly what fails and exactly how to fix it.<br>
+**Try it.** `npm install && npm run axe && npm run audit`
+
+<p align="center">
+  <img src=".github/assets/demo.png" alt="Terminal output of npm run axe: axe reports violations on nine criteria and nothing at all on seven failing pages, including keyboard, focus, reflow and non-text contrast." width="100%">
+</p>
+
 
 Failing markup and its corrected counterpart, side by side, indexed by WCAG
 success criterion. Sixteen criteria, Levels A and AA.
