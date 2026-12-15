@@ -13,7 +13,7 @@
 
 **What it is.** Failing markup beside its corrected version for the WCAG 2.2 criteria that matter most, plus a browser driven audit for the criteria no scanner reports.<br>
 **Who it is for.** Developers, QA and accessibility auditors who need to show a client exactly what fails and exactly how to fix it.<br>
-**Try it.** `npm install && npm run axe && npm run audit`
+**Try it.** [Open the live demo](https://buildwithabdullah.github.io/wcag-fix-library/) in your browser, or run `npm install && npm run axe && npm run audit`
 
 <p align="center">
   <img src=".github/assets/demo.png" alt="Terminal output of npm run axe: axe reports violations on nine criteria and nothing at all on seven failing pages, including keyboard, focus, reflow and non-text contrast." width="100%">
@@ -30,7 +30,7 @@ drives a real browser, presses real keys and measures what is painted.
 
 ```
 npm install
-npm run verify     # 886 assertions about the repository, no browser
+npm run verify     # 894 assertions about the repository, no browser
 npm test           # 171 tests, including a real browser
 npm run audit      # the seven criteria no scanner reports, judged
 npm run axe        # the scanner's view, for comparison
@@ -263,7 +263,7 @@ npm install
 npm run verify
 ```
 
-886 assertions about the repository, with no browser and no network: every
+894 assertions about the repository, with no browser and no network: every
 folder has its four files, every catalogued finding has a description a reader
 can act on, every finding id belongs to the criterion it names, no judge
 imports a browser driver, `CATALOGUE.md` matches what its generator produces,
